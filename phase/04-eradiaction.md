@@ -1,7 +1,10 @@
 Phase 4: Eradication
+
 Goal: Remove the root cause of the incident and all attacker artifacts from the
 environment.
+
 4.1 Root Cause Analysis
+
 Before eradicating, identify how the attacker got in:
 Vector
 Investigation Steps
@@ -19,7 +22,9 @@ Supply Chain
 Identify affected software version and blast radius
 Brute Force
 Review auth logs for failed attempts before success
+
 4.2 Eradication Checklist
+
 All malware and attacker tools removed from affected systems
 Persistence mechanisms removed (registry keys, scheduled tasks, cron jobs, startup
 items)
@@ -30,7 +35,9 @@ Rogue accounts or services created by attacker removed
 Malicious firewall rules or routing changes reverted
 Cloud resources spun up by attacker terminated
 Exploited vulnerability patched or mitigated
+
 4.3 Persistence Mechanism Checklist
+
 Attackers commonly establish persistence via these methods — check all:
 Windows:
 Registry Run keys ( HKCU\Software\Microsoft\Windows\CurrentVersion\Run )
@@ -51,7 +58,9 @@ IAM users, roles, or access keys created by attacker
 Lambda functions or cloud functions added
 New VMs or containers spun up
 Logging or alerting disabled
+
 4.4 System Rebuild vs. Clean Decision
+
 Scenario
 Recommendation
 Ransomware encrypted system
@@ -68,11 +77,14 @@ Cloud instance compromised
 Terminate and redeploy
 Rule of thumb: When in doubt, rebuild. A compromised system can never be fully
 trusted.
+
 4.5 Validation After Eradication
+
 Rescan system with updated AV/EDR signatures
 No active C2 communication observed in network logs
 No suspicious processes running
 All known IOCs blocked and no longer seen in logs
 Affected accounts show no further unauthorized activity
+
  Next Phase: 
 Recovery
