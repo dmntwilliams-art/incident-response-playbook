@@ -1,3 +1,5 @@
+![Incident Response Playbook. Six phases, mapped to current NIST guidance.](assets/banner.png)
+
 # Incident Response Playbook
 
 A practitioner-built incident response (IR) playbook for security analysts, IR teams, and SOC leads. It uses the six-phase SANS incident handling model and maps each phase to NIST SP 800-61 Rev. 3 and the NIST Cybersecurity Framework (CSF) 2.0.
