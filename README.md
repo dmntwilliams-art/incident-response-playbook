@@ -68,3 +68,7 @@ Replace every `[placeholder]`, and have legal counsel confirm the reporting dead
 - [SANS Incident Handler's Handbook](https://www.sans.org/white-papers/33901/)
 
 See [CHANGELOG.md](CHANGELOG.md) for revisions.
+
+## Ownership
+
+Copyright © 2026 Diamante Williams ([dmntwilliams-art](https://github.com/dmntwilliams-art)). All rights reserved. You're welcome to read it and learn from it. Ask before republishing it.
